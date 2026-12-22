@@ -1,0 +1,12 @@
+# Documents sources et fichiers locaux à ne pas publier
+*.doc
+*.docx
+*.odt
+*.pdf
+*.html
+*.aje
+*.sqlite
+*.db
+*.csv
+*.zip
+.DS_Store
